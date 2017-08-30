@@ -1,6 +1,6 @@
 Welcome to the AJE wiki!
 
-**What does Compression ratio Change?**
+**What does Compression ratio Change?**  [Overall Pressure Ratio](https://en.wikipedia.org/wiki/Overall_pressure_ratio)
   The compression ratio of the turbo machinery will not change with altitude as long as the speed of the compressor does not change (excluding Reynolds number effects). This will lower the maximum pressure in parallel with the outside pressure.
 
 However, to create the same lift at altitude, the aircraft has to fly faster. In 10 km, where the air density is roughly 1/4 of sea level density, the airplane has to fly twice as fast. Also, air temperature drops with altitude, so the flight Mach number increases even more. And this Mach number determines how much ram compression happens ahead of and in the intake. Flying fast will increase the intake pressure level, which partially compensates for the lower atmospheric pressure. Since the pressure rises with the square of the Mach number, fast airplanes have a clear advantage here.
