@@ -15,4 +15,6 @@ The most recent civilian engines achieve a pressure ratio of around 50 using 15 
 **What does a High bypas vs a Low bypass engine differ.**
    High bypass turbofan generates more thrust at low speeds, and a low bypass one at high speeds. 
 
+Forum Thread:: https://forum.kerbalspaceprogram.com/index.php?/topic/139868-13-advanced-jet-engine-v290-august-22-throttle-and-ramjet-improvements/
+
 
