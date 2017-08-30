@@ -8,15 +8,18 @@ However, to create the same lift at altitude, the aircraft has to fly faster. In
 Take the Concorde: Its Olympus 593 had a compression ratio of measly 12, but the precompression around the intake added another factor of 7 at Mach 2, so the total pressure ratio between the peak pressure in the engine and outside air was over 80! Admittedly, this air pressure was only 76 mbar at the cruising altitude of the Concorde, so the absolute peak pressure in the engine was a much less impressive 6 bar.
 
 
-**Typical compression ratios: **  The first operational turbojet, the Junkers Jumo 004 of 1943, had a compression ratio of just 3.2 using 7 compressor stages. The more recent Eurojet EJ200 of the Eurofighter achieves a compression ratio of around 26 with a similar size and weight using 8 compressed stages, but produces almost 7 times more thrust. 
+**Typical compression ratios**  The first operational turbojet, the Junkers Jumo 004 of 1943, had a compression ratio of just 3.2 using 7 compressor stages. The more recent Eurojet EJ200 of the Eurofighter achieves a compression ratio of around 26 with a similar size and weight using 8 compressed stages, but produces almost 7 times more thrust. 
 
 The most recent civilian engines achieve a pressure ratio of around 50 using 15 compressor stages. They compress the air more because they heat and accelerate the air less during the combustion process. Since the maximum heat inside the engine is limited by the materials used, a higher compression in military engines would leave less thermal margin for combustion heating. The higher nozzle velocities of supersonic-capable engines are best achieved with less compression and more combustion heating.
 
-**What does a High bypas vs a Low bypass engine differ.**
+**What does a High bypas vs a Low bypass engine differ**
    High bypass turbofan generates more thrust at low speeds, and a low bypass one at high speeds. 
-:::
+
+***
 
 MIT's nice page on engine performance: [Performance of Jet Engines](http://web.mit.edu/16.unified/www/SPRING/propulsion/notes/node85.html)
+
+***
 
 Forum Thread:: https://forum.kerbalspaceprogram.com/index.php?/topic/139868-13-advanced-jet-engine-v290-august-22-throttle-and-ramjet-improvements/
 
