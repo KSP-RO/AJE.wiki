@@ -12,6 +12,13 @@ Take the Concorde: Its Olympus 593 had a compression ratio of measly 12, but the
 
 The most recent civilian engines achieve a pressure ratio of around 50 using 15 compressor stages. They compress the air more because they heat and accelerate the air less during the combustion process. Since the maximum heat inside the engine is limited by the materials used, a higher compression in military engines would leave less thermal margin for combustion heating. The higher nozzle velocities of supersonic-capable engines are best achieved with less compression and more combustion heating.
 
+**Advantages of high overall pressure ratios**
+A higher overall pressure ratio implies higher efficiency, but the engine will usually weigh more, so there is a compromise. A high overall pressure ratio permits a larger area ratio nozzle to be fitted on the jet engine. This means that more of the heat energy is converted to jet speed, and energetic efficiency improves. This is reflected in improvements in the engine's specific fuel consumption.
+
+**Disadvantages of high overall pressure ratios**
+One of the primary limiting factors on pressure ratio in modern designs is that the air heats up as it is compressed. As the air travels through the compressor stages it can reach temperatures that pose a material failure risk for the compressor blades.  An additional concern is weight. A higher compression ratio implies a heavier engine, which in turn costs fuel to carry around.
+
+
 **What does a High bypas vs a Low bypass engine differ**
    High bypass turbofan generates more thrust at low speeds, and a low bypass one at high speeds. 
 
