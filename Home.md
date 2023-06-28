@@ -19,8 +19,8 @@ A higher overall pressure ratio implies higher efficiency, but the engine will u
 One of the primary limiting factors on pressure ratio in modern designs is that the air heats up as it is compressed. As the air travels through the compressor stages it can reach temperatures that pose a material failure risk for the compressor blades.  An additional concern is weight. A higher compression ratio implies a heavier engine, which in turn costs fuel to carry around.
 
 
-**What does a High bypas vs a Low bypass engine differ**
-   High bypass turbofan generates more thrust at low speeds, and a low bypass one at high speeds. 
+**How does a High bypass vs a Low Bypass engine differ?**
+A High bypass turbofan generates more thrust at low speeds, and a Low Bypass one at high speeds. 
 
 ***
 
