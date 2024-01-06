@@ -79,3 +79,21 @@ default value = 0 (kN)
 ### idleNPR
 This is the idle Nozzle Pressure Ratio, or the pressure inside the nozzle over the ambient pressure while the engine is at idle. This helps determine the minimum thrust of the engine, and fit the engine solver.
 default value = 1.05 (unitless)
+
+# Ramjet Engines
+### Area
+This is the area of the ramjet. It is the primary factor determining the thrust and required intake area of a ramjet.
+Default value = 0.1 (m^2)
+### Mdes
+This is the Mach design point. It is used to help fit the engine solver to give more accurate engine performance, but will not directly effect the engine.
+default value = 0.9 (Mach)
+### Tdes
+This is the temperature design point. It is used to help fit the engine solver to give more accurate engine performance, but will not directly effect the engine.
+### eta_n
+Conditions at afterburner exit/nozzle inlet, or nozzle efficiency. This determines the exhaust exit velocity, and consequently engine specific impulse/SFC.
+### FHV
+This is the fuel heat of burning, or the amount of energy released when a kilogram(?) of fuel is combusted. It is the primary factor used to determine the fuel efficiency of an engine.
+default value = 48.6*10^6 (joules)
+### adjustableNozzle
+This determines if an adjustable nozzle is present. An adjustable nozzle varies the engine nozzle area to maintain an optimal pressure ratio in all conditions, improving engine performance. Setting this to false on a ramjet appears to cause nonsensical performance results, and should probably be left as default.
+default value = true (boolean)
