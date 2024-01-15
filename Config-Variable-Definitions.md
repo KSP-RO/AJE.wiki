@@ -91,9 +91,13 @@ default value = 0.9 (Mach)
 This is the temperature design point. It is used to help fit the engine solver to give more accurate engine performance, but will not directly effect the engine.
 ### eta_n
 Conditions at afterburner exit/nozzle inlet, or nozzle efficiency. This determines the exhaust exit velocity, and consequently engine specific impulse/SFC.
+default value = 0.9 (unitless)
 ### FHV
-This is the fuel heat of burning, or the amount of energy released when a kilogram(?) of fuel is combusted. It is the primary factor used to determine the fuel efficiency of an engine.
+This is the fuel heat of burning, or the amount of energy released when a kilogram(?) of fuel is combusted. It is the primary factor used to determine the fuel efficiency of an engine, and also indirectly effects thrust.
 default value = 48.6*10^6 (joules)
+### maxFar
+This is the maximum fuel to air ratio, or how much fuel can be injected for the amount of air being consumed by the ramjet. Increasing this will greatly increase thrust at lower speeds, but also increase the engine internal temperature.
+default value = 0.06676 (unitless)
 ### adjustableNozzle
 This determines if an adjustable nozzle is present. An adjustable nozzle varies the engine nozzle area to maintain an optimal pressure ratio in all conditions, improving engine performance. Setting this to false on a ramjet appears to cause nonsensical performance results, and should probably be left as default.
 default value = true (boolean)
